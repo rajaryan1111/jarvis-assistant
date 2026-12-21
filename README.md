@@ -1,5 +1,8 @@
 # Jarvis — AI Voice Assistant
 
+**[Portfolio case study](https://raj-aryan-portfolio-nine.vercel.app/#case-jarvis)** · This macOS assistant runs locally; no public hosted assistant is verified.
+
+
 [![CI](https://github.com/rajaryan1111/jarvis-assistant/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rajaryan1111/jarvis-assistant/actions/workflows/ci.yml)
 
 A macOS-focused personal AI assistant that combines **voice interaction, vision, retrieval, LLM tools and desktop automation** in one Python application, with a browser-based HUD.
